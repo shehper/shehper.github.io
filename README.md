@@ -2,7 +2,7 @@
 
 I am an AI researcher, currently a Senior Research Scientist on NVIDIA’s Nemotron pretraining team.
 
-I began my career in theoretical physics, studying supersymmetric and topological quantum field theories. During my postdoctoral research, I transitioned to reinforcement learning for mathematical research; and before joining NVIDIA, I worked on language models at [Essential AI](https://essential.ai/). 
+I started my research career in theoretical physics, studying supersymmetric and topological quantum field theories. During my postdoctoral research, I transitioned to reinforcement learning for mathematics; and before joining NVIDIA, I worked on language models at Essential AI. 
 
 
 
@@ -36,7 +36,7 @@ I began my career in theoretical physics, studying supersymmetric and topologica
   **A. Shehper**, A. M. Medina-Mardones, L. Fagan, B. Lewandowski, A. Gruen, Y. Qiu, P. Kucharski, Z. Wang, S. Gukov.
 
 - **[The Two-Hump Problem: Bridging the Difficulty Gap in Mathematical Reinforcement Learning](https://arxiv.org/abs/2606.21611)** (ICML 2026)  
-  L. Fagan, M. Tarquini, **A. Shehper**, M. Manko, A. Gruen, C. Huang, G. Butbaia, D. Passaro, S. Gukov. (Co-first author with L. Fagan and M. Tarquini.)
+  L. Fagan*, M. Tarquini*, **A. Shehper***, M. Manko, A. Gruen, C. Huang, G. Butbaia, D. Passaro, S. Gukov. (*equal contribution.)
 
 - **[Hierarchical Reinforcement Learning for Sparse-Reward Search in Commutative Algebra](https://arxiv.org/abs/2606.22922)** (ICML 2026)  
   G. Butbaia, P. Orland, C. Huang, D. Passaro, L. Fagan, M. Tarquini, H. Dao, D. Eisenbud, **A. Shehper**, S. Gukov.
