@@ -36,7 +36,7 @@ I started my career in theoretical physics, studying supersymmetric and topologi
   **A. Shehper**, A. M. Medina-Mardones, L. Fagan, B. Lewandowski, A. Gruen, Y. Qiu, P. Kucharski, Z. Wang, S. Gukov.
 
 - **[The Two-Hump Problem: Bridging the Difficulty Gap in Mathematical Reinforcement Learning](https://arxiv.org/abs/2606.21611)** (ICML 2026)  
-  L. Fagan\*, M. Tarquini\*, **A. Shehper**\*, M. Manko, A. Gruen, C. Huang, G. Butbaia, D. Passaro, S. Gukov. (\* equal contribution.)
+  L. Fagan\*, M. Tarquini\*, **A. Shehper**\*, M. Manko, A. Gruen, C. Huang, G. Butbaia, D. Passaro, S. Gukov. (\*equal contribution.)
 
 - **[Hierarchical Reinforcement Learning for Sparse-Reward Search in Commutative Algebra](https://arxiv.org/abs/2606.22922)** (ICML 2026)  
   G. Butbaia, P. Orland, C. Huang, D. Passaro, L. Fagan, M. Tarquini, H. Dao, D. Eisenbud, **A. Shehper**, S. Gukov.
