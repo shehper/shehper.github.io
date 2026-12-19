@@ -2,7 +2,7 @@
 
 I am an AI researcher, currently a Senior Research Scientist on NVIDIA’s Nemotron pretraining team.
 
-I began my research career in theoretical physics, studying supersymmetric and topological quantum field theories. During my postdoctoral research, I transitioned to reinforcement learning for mathematical research; and before joining NVIDIA, I worked on language models at [Essential AI](https://essential.ai/). 
+I began my career in theoretical physics, studying supersymmetric and topological quantum field theories. During my postdoctoral research, I transitioned to reinforcement learning for mathematical research; and before joining NVIDIA, I worked on language models at [Essential AI](https://essential.ai/). 
 
 
 
